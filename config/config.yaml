@@ -1,0 +1,52 @@
+# Spam Call Detection System Configuration
+
+system:
+  name: "Spam Call Detection System"
+  version: "1.0.0"
+  debug: false
+
+mcp_server:
+  host: "localhost"
+  port: 8000
+  transport: "stdio"
+  max_connections: 100
+
+database:
+  type: "sqlite"
+  path: "data/spam_calls.db"
+  backup_enabled: true
+  backup_interval_hours: 24
+
+ml_models:
+  text_models:
+    default_model: "ensemble"
+    bert_model: "distilbert-base-uncased"
+    max_sequence_length: 512
+    batch_size: 8
+  audio_models:
+    sample_rate: 16000
+    n_mfcc: 13
+    n_fft: 2048
+    hop_length: 512
+  training:
+    test_size: 0.2
+    random_state: 42
+    cross_validation_folds: 5
+
+dashboard:
+  title: "Spam Call Detection Dashboard"
+  theme: "streamlit"
+  refresh_interval_seconds: 30
+  max_history_days: 90
+
+privacy:
+  phone_number_hashing: true
+  audio_file_retention_days: 7
+  anonymize_transcripts: false
+  gdpr_compliance: true
+
+logging:
+  level: "INFO"
+  file_path: "logs/spam_detection.log"
+  max_file_size_mb: 10
+  backup_count: 5

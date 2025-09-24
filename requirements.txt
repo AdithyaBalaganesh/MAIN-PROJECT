@@ -1,0 +1,57 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+
+# MCP Framework
+mcp
+httpx
+asyncio-mqtt
+
+# Machine Learning & AI
+transformers
+torch
+torchaudio
+xgboost
+lightgbm
+joblib
+
+# Audio Processing
+librosa
+soundfile
+pydub
+whisper
+
+# Dashboard & Visualization
+streamlit
+dash
+dash-bootstrap-components
+bokeh
+
+# Database & Storage
+sqlalchemy
+redis
+pymongo
+
+# Data Processing & APIs
+requests
+beautifulsoup4
+selenium
+celery
+
+# Testing & Development
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Production & Monitoring
+gunicorn
+prometheus-client
+psutil
